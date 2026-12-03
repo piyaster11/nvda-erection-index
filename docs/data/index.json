@@ -3,16 +3,16 @@
   "name": "NVIDIA Erection Index",
   "source": "Yahoo Finance",
   "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?range=2y&interval=1d&events=history",
-  "as_of": "2026-12-02",
-  "as_of_label": "December 2, 2026",
+  "as_of": "2026-12-03",
+  "as_of_label": "December 3, 2026",
   "timezone": "America/New_York",
-  "generated_at": "2026-12-02T17:05:09Z",
-  "price": 151.525,
-  "prev_close_price": 156.67,
-  "change": -5.145,
-  "change_pct": -3.28,
-  "score": 18,
-  "score_raw": 17.6,
+  "generated_at": "2026-12-03T21:13:51Z",
+  "price": 150.57,
+  "prev_close_price": 151.72,
+  "change": -1.15,
+  "change_pct": -0.76,
+  "score": 20,
+  "score_raw": 19.56,
   "label": "Limp / Extreme Fear",
   "label_short": "Limp",
   "zone": "limp",
@@ -21,102 +21,86 @@
       "id": "momentum",
       "name": "Price vs 125-day MA",
       "description": "How far the adjusted close sits above or below its 125-session moving average.",
-      "value_label": "-26.3% vs 125-day MA",
-      "score": 6.7,
-      "ma125": 205.6073,
-      "pct_vs_ma": -26.3
+      "value_label": "-26.5% vs 125-day MA",
+      "score": 6.6,
+      "ma125": 204.8509,
+      "pct_vs_ma": -26.5
     },
     {
       "id": "rsi",
       "name": "14-day RSI",
       "description": "Wilder relative strength index. High RSI leans greedy; low RSI leans fearful.",
-      "value_label": "39.6",
-      "score": 39.6,
-      "rsi": 39.62
+      "value_label": "39.3",
+      "score": 39.3,
+      "rsi": 39.31
     },
     {
       "id": "range",
       "name": "52-week high / low",
       "description": "Where the latest close sits between the 52-week high and low (using daily highs and lows).",
-      "value_label": "22.7% of 52-week range",
-      "score": 22.7,
+      "value_label": "21.9% of 52-week range",
+      "score": 21.9,
       "high52": 243.37,
       "low52": 124.5,
-      "range_pct": 22.73
+      "range_pct": 21.93
     },
     {
       "id": "volatility",
       "name": "20-day vs 1-year volatility",
       "description": "Inverse reading: short-term volatility above its 1-year average scores lower (fear); calmer tape scores higher.",
-      "value_label": "2.59\u00d7 the 1-year average",
+      "value_label": "2.58\u00d7 the 1-year average",
       "score": 0.0,
-      "ratio": 2.587,
-      "vol20": 8.506,
-      "vol1y": 3.288
+      "ratio": 2.583,
+      "vol20": 8.492,
+      "vol1y": 3.287
     },
     {
       "id": "returns",
       "name": "5 / 20-day return",
       "description": "Average of short-term (5-session) and medium-term (20-session) price returns.",
-      "value_label": "-2.5% (5d) \u00b7 -26.7% (20d)",
-      "score": 18.9,
-      "ret5_pct": -2.48,
-      "ret20_pct": -26.69
+      "value_label": "+1.0% (5d) \u00b7 -24.6% (20d)",
+      "score": 29.9,
+      "ret5_pct": 1.01,
+      "ret20_pct": -24.64
     }
   ],
   "history": {
     "previous_close": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "score": 18,
-      "score_raw": 18.11,
+      "score_raw": 17.86,
       "label": "Limp / Extreme Fear",
       "label_short": "Limp",
       "zone": "limp",
-      "price": 156.67,
-      "close": 156.67
+      "price": 151.72,
+      "close": 151.72
     },
     "week_ago": {
-      "date": "2026-11-24",
-      "score": 20,
-      "score_raw": 19.74,
+      "date": "2026-11-25",
+      "score": 17,
+      "score_raw": 17.24,
       "label": "Limp / Extreme Fear",
       "label_short": "Limp",
       "zone": "limp",
-      "price": 155.38,
-      "close": 155.38
+      "price": 149.0618,
+      "close": 149.3
     },
     "month_ago": {
-      "date": "2026-11-02",
-      "score": 41,
-      "score_raw": 40.78,
+      "date": "2026-11-03",
+      "score": 44,
+      "score_raw": 43.88,
       "label": "Half-mast / Fear",
       "label_short": "Half-mast",
       "zone": "fear",
-      "price": 202.06,
-      "close": 202.06
+      "price": 206.3602,
+      "close": 206.69
     }
   },
   "series": [
     {
-      "date": "2025-12-04",
-      "score": 61,
-      "score_raw": 60.87,
-      "price": 183.38,
-      "label_short": "Rising",
-      "zone": "greed"
-    },
-    {
-      "date": "2025-12-05",
-      "score": 63,
-      "score_raw": 62.58,
-      "price": 182.41,
-      "label_short": "Rising",
-      "zone": "greed"
-    },
-    {
       "date": "2025-12-08",
       "score": 65,
-      "score_raw": 64.86,
+      "score_raw": 64.82,
       "price": 185.55,
       "label_short": "Rising",
       "zone": "greed"
@@ -124,7 +108,7 @@
     {
       "date": "2025-12-09",
       "score": 64,
-      "score_raw": 63.98,
+      "score_raw": 63.94,
       "price": 184.97,
       "label_short": "Rising",
       "zone": "greed"
@@ -132,7 +116,7 @@
     {
       "date": "2025-12-10",
       "score": 64,
-      "score_raw": 64.31,
+      "score_raw": 64.26,
       "price": 183.78,
       "label_short": "Rising",
       "zone": "greed"
@@ -140,7 +124,7 @@
     {
       "date": "2025-12-11",
       "score": 59,
-      "score_raw": 59.5,
+      "score_raw": 59.45,
       "price": 180.93,
       "label_short": "Rising",
       "zone": "greed"
@@ -148,7 +132,7 @@
     {
       "date": "2025-12-12",
       "score": 54,
-      "score_raw": 54.33,
+      "score_raw": 54.28,
       "price": 175.02,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -156,7 +140,7 @@
     {
       "date": "2025-12-15",
       "score": 55,
-      "score_raw": 54.61,
+      "score_raw": 54.56,
       "price": 176.29,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -164,7 +148,7 @@
     {
       "date": "2025-12-16",
       "score": 57,
-      "score_raw": 56.84,
+      "score_raw": 56.79,
       "price": 177.72,
       "label_short": "Rising",
       "zone": "greed"
@@ -172,7 +156,7 @@
     {
       "date": "2025-12-17",
       "score": 51,
-      "score_raw": 50.74,
+      "score_raw": 50.69,
       "price": 170.94,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -180,7 +164,7 @@
     {
       "date": "2025-12-18",
       "score": 54,
-      "score_raw": 54.24,
+      "score_raw": 54.2,
       "price": 174.14,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -188,7 +172,7 @@
     {
       "date": "2025-12-19",
       "score": 65,
-      "score_raw": 64.79,
+      "score_raw": 64.74,
       "price": 180.99,
       "label_short": "Rising",
       "zone": "greed"
@@ -196,7 +180,7 @@
     {
       "date": "2025-12-22",
       "score": 68,
-      "score_raw": 67.64,
+      "score_raw": 67.59,
       "price": 183.69,
       "label_short": "Rising",
       "zone": "greed"
@@ -204,7 +188,7 @@
     {
       "date": "2025-12-23",
       "score": 72,
-      "score_raw": 71.99,
+      "score_raw": 71.94,
       "price": 189.21,
       "label_short": "Rising",
       "zone": "greed"
@@ -212,7 +196,7 @@
     {
       "date": "2025-12-24",
       "score": 74,
-      "score_raw": 73.57,
+      "score_raw": 73.52,
       "price": 188.61,
       "label_short": "Rising",
       "zone": "greed"
@@ -220,7 +204,7 @@
     {
       "date": "2025-12-26",
       "score": 74,
-      "score_raw": 74.4,
+      "score_raw": 74.35,
       "price": 190.53,
       "label_short": "Rising",
       "zone": "greed"
@@ -228,7 +212,7 @@
     {
       "date": "2025-12-29",
       "score": 71,
-      "score_raw": 71.21,
+      "score_raw": 71.17,
       "price": 188.22,
       "label_short": "Rising",
       "zone": "greed"
@@ -236,7 +220,7 @@
     {
       "date": "2025-12-30",
       "score": 69,
-      "score_raw": 69.1,
+      "score_raw": 69.05,
       "price": 187.54,
       "label_short": "Rising",
       "zone": "greed"
@@ -244,7 +228,7 @@
     {
       "date": "2025-12-31",
       "score": 66,
-      "score_raw": 65.68,
+      "score_raw": 65.63,
       "price": 186.5,
       "label_short": "Rising",
       "zone": "greed"
@@ -252,7 +236,7 @@
     {
       "date": "2026-01-02",
       "score": 69,
-      "score_raw": 68.88,
+      "score_raw": 68.84,
       "price": 188.85,
       "label_short": "Rising",
       "zone": "greed"
@@ -260,15 +244,15 @@
     {
       "date": "2026-01-05",
       "score": 67,
-      "score_raw": 66.77,
+      "score_raw": 66.72,
       "price": 188.12,
       "label_short": "Rising",
       "zone": "greed"
     },
     {
       "date": "2026-01-06",
-      "score": 67,
-      "score_raw": 66.55,
+      "score": 66,
+      "score_raw": 66.5,
       "price": 187.24,
       "label_short": "Rising",
       "zone": "greed"
@@ -276,7 +260,7 @@
     {
       "date": "2026-01-07",
       "score": 68,
-      "score_raw": 68.44,
+      "score_raw": 68.39,
       "price": 189.11,
       "label_short": "Rising",
       "zone": "greed"
@@ -284,7 +268,7 @@
     {
       "date": "2026-01-08",
       "score": 64,
-      "score_raw": 63.56,
+      "score_raw": 63.52,
       "price": 185.04,
       "label_short": "Rising",
       "zone": "greed"
@@ -292,7 +276,7 @@
     {
       "date": "2026-01-09",
       "score": 63,
-      "score_raw": 62.73,
+      "score_raw": 62.69,
       "price": 184.86,
       "label_short": "Rising",
       "zone": "greed"
@@ -300,7 +284,7 @@
     {
       "date": "2026-01-12",
       "score": 64,
-      "score_raw": 63.67,
+      "score_raw": 63.63,
       "price": 184.94,
       "label_short": "Rising",
       "zone": "greed"
@@ -308,7 +292,7 @@
     {
       "date": "2026-01-13",
       "score": 67,
-      "score_raw": 66.6,
+      "score_raw": 66.55,
       "price": 185.81,
       "label_short": "Rising",
       "zone": "greed"
@@ -316,7 +300,7 @@
     {
       "date": "2026-01-14",
       "score": 62,
-      "score_raw": 62.35,
+      "score_raw": 62.3,
       "price": 183.14,
       "label_short": "Rising",
       "zone": "greed"
@@ -324,7 +308,7 @@
     {
       "date": "2026-01-15",
       "score": 68,
-      "score_raw": 68.1,
+      "score_raw": 68.05,
       "price": 187.05,
       "label_short": "Rising",
       "zone": "greed"
@@ -332,7 +316,7 @@
     {
       "date": "2026-01-16",
       "score": 69,
-      "score_raw": 68.88,
+      "score_raw": 68.83,
       "price": 186.23,
       "label_short": "Rising",
       "zone": "greed"
@@ -340,7 +324,7 @@
     {
       "date": "2026-01-20",
       "score": 58,
-      "score_raw": 57.74,
+      "score_raw": 57.69,
       "price": 178.07,
       "label_short": "Rising",
       "zone": "greed"
@@ -348,7 +332,7 @@
     {
       "date": "2026-01-21",
       "score": 63,
-      "score_raw": 62.85,
+      "score_raw": 62.8,
       "price": 183.32,
       "label_short": "Rising",
       "zone": "greed"
@@ -356,7 +340,7 @@
     {
       "date": "2026-01-22",
       "score": 65,
-      "score_raw": 65.13,
+      "score_raw": 65.09,
       "price": 184.84,
       "label_short": "Rising",
       "zone": "greed"
@@ -364,7 +348,7 @@
     {
       "date": "2026-01-23",
       "score": 66,
-      "score_raw": 66.45,
+      "score_raw": 66.4,
       "price": 187.67,
       "label_short": "Rising",
       "zone": "greed"
@@ -372,7 +356,7 @@
     {
       "date": "2026-01-26",
       "score": 65,
-      "score_raw": 65.32,
+      "score_raw": 65.27,
       "price": 186.47,
       "label_short": "Rising",
       "zone": "greed"
@@ -380,7 +364,7 @@
     {
       "date": "2026-01-27",
       "score": 70,
-      "score_raw": 69.76,
+      "score_raw": 69.72,
       "price": 188.52,
       "label_short": "Rising",
       "zone": "greed"
@@ -388,7 +372,7 @@
     {
       "date": "2026-01-28",
       "score": 72,
-      "score_raw": 71.75,
+      "score_raw": 71.7,
       "price": 191.52,
       "label_short": "Rising",
       "zone": "greed"
@@ -396,7 +380,7 @@
     {
       "date": "2026-01-29",
       "score": 72,
-      "score_raw": 72.41,
+      "score_raw": 72.36,
       "price": 192.51,
       "label_short": "Rising",
       "zone": "greed"
@@ -404,7 +388,7 @@
     {
       "date": "2026-01-30",
       "score": 70,
-      "score_raw": 69.97,
+      "score_raw": 69.92,
       "price": 191.13,
       "label_short": "Rising",
       "zone": "greed"
@@ -412,7 +396,7 @@
     {
       "date": "2026-02-02",
       "score": 63,
-      "score_raw": 62.72,
+      "score_raw": 62.67,
       "price": 185.61,
       "label_short": "Rising",
       "zone": "greed"
@@ -420,7 +404,7 @@
     {
       "date": "2026-02-03",
       "score": 56,
-      "score_raw": 55.74,
+      "score_raw": 55.7,
       "price": 180.34,
       "label_short": "Rising",
       "zone": "greed"
@@ -428,7 +412,7 @@
     {
       "date": "2026-02-04",
       "score": 49,
-      "score_raw": 48.9,
+      "score_raw": 48.86,
       "price": 174.19,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -436,7 +420,7 @@
     {
       "date": "2026-02-05",
       "score": 47,
-      "score_raw": 46.8,
+      "score_raw": 46.76,
       "price": 171.88,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -444,7 +428,7 @@
     {
       "date": "2026-02-06",
       "score": 57,
-      "score_raw": 56.58,
+      "score_raw": 56.53,
       "price": 185.41,
       "label_short": "Rising",
       "zone": "greed"
@@ -452,7 +436,7 @@
     {
       "date": "2026-02-09",
       "score": 63,
-      "score_raw": 62.99,
+      "score_raw": 62.94,
       "price": 190.04,
       "label_short": "Rising",
       "zone": "greed"
@@ -460,7 +444,7 @@
     {
       "date": "2026-02-10",
       "score": 63,
-      "score_raw": 62.79,
+      "score_raw": 62.74,
       "price": 188.54,
       "label_short": "Rising",
       "zone": "greed"
@@ -468,7 +452,7 @@
     {
       "date": "2026-02-11",
       "score": 65,
-      "score_raw": 65.24,
+      "score_raw": 65.19,
       "price": 190.05,
       "label_short": "Rising",
       "zone": "greed"
@@ -476,7 +460,7 @@
     {
       "date": "2026-02-12",
       "score": 63,
-      "score_raw": 63.02,
+      "score_raw": 62.97,
       "price": 186.94,
       "label_short": "Rising",
       "zone": "greed"
@@ -484,7 +468,7 @@
     {
       "date": "2026-02-13",
       "score": 54,
-      "score_raw": 54.04,
+      "score_raw": 54.0,
       "price": 182.81,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -492,7 +476,7 @@
     {
       "date": "2026-02-17",
       "score": 55,
-      "score_raw": 55.07,
+      "score_raw": 55.02,
       "price": 184.97,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -500,7 +484,7 @@
     {
       "date": "2026-02-18",
       "score": 62,
-      "score_raw": 61.9,
+      "score_raw": 61.85,
       "price": 187.98,
       "label_short": "Rising",
       "zone": "greed"
@@ -508,7 +492,7 @@
     {
       "date": "2026-02-19",
       "score": 61,
-      "score_raw": 60.96,
+      "score_raw": 60.92,
       "price": 187.9,
       "label_short": "Rising",
       "zone": "greed"
@@ -516,7 +500,7 @@
     {
       "date": "2026-02-20",
       "score": 64,
-      "score_raw": 63.87,
+      "score_raw": 63.82,
       "price": 189.82,
       "label_short": "Rising",
       "zone": "greed"
@@ -524,15 +508,15 @@
     {
       "date": "2026-02-23",
       "score": 67,
-      "score_raw": 66.57,
+      "score_raw": 66.52,
       "price": 191.55,
       "label_short": "Rising",
       "zone": "greed"
     },
     {
       "date": "2026-02-24",
-      "score": 68,
-      "score_raw": 67.51,
+      "score": 67,
+      "score_raw": 67.46,
       "price": 192.85,
       "label_short": "Rising",
       "zone": "greed"
@@ -540,7 +524,7 @@
     {
       "date": "2026-02-25",
       "score": 69,
-      "score_raw": 69.05,
+      "score_raw": 69.0,
       "price": 195.56,
       "label_short": "Rising",
       "zone": "greed"
@@ -548,7 +532,7 @@
     {
       "date": "2026-02-26",
       "score": 54,
-      "score_raw": 53.95,
+      "score_raw": 53.9,
       "price": 184.89,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -556,7 +540,7 @@
     {
       "date": "2026-02-27",
       "score": 44,
-      "score_raw": 44.41,
+      "score_raw": 44.36,
       "price": 177.19,
       "label_short": "Half-mast",
       "zone": "fear"
@@ -564,7 +548,7 @@
     {
       "date": "2026-03-02",
       "score": 48,
-      "score_raw": 48.28,
+      "score_raw": 48.23,
       "price": 182.48,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -572,7 +556,7 @@
     {
       "date": "2026-03-03",
       "score": 47,
-      "score_raw": 46.91,
+      "score_raw": 46.87,
       "price": 180.05,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -580,7 +564,7 @@
     {
       "date": "2026-03-04",
       "score": 50,
-      "score_raw": 50.27,
+      "score_raw": 50.22,
       "price": 183.04,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -588,7 +572,7 @@
     {
       "date": "2026-03-05",
       "score": 55,
-      "score_raw": 55.5,
+      "score_raw": 55.45,
       "price": 183.34,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -596,7 +580,7 @@
     {
       "date": "2026-03-06",
       "score": 52,
-      "score_raw": 51.65,
+      "score_raw": 51.6,
       "price": 177.82,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -604,7 +588,7 @@
     {
       "date": "2026-03-09",
       "score": 58,
-      "score_raw": 57.57,
+      "score_raw": 57.52,
       "price": 182.65,
       "label_short": "Rising",
       "zone": "greed"
@@ -612,7 +596,7 @@
     {
       "date": "2026-03-10",
       "score": 60,
-      "score_raw": 60.44,
+      "score_raw": 60.39,
       "price": 184.77,
       "label_short": "Rising",
       "zone": "greed"
@@ -620,7 +604,7 @@
     {
       "date": "2026-03-11",
       "score": 61,
-      "score_raw": 60.99,
+      "score_raw": 60.95,
       "price": 186.03,
       "label_short": "Rising",
       "zone": "greed"
@@ -628,7 +612,7 @@
     {
       "date": "2026-03-12",
       "score": 57,
-      "score_raw": 57.18,
+      "score_raw": 57.13,
       "price": 183.14,
       "label_short": "Rising",
       "zone": "greed"
@@ -636,7 +620,7 @@
     {
       "date": "2026-03-13",
       "score": 56,
-      "score_raw": 56.11,
+      "score_raw": 56.07,
       "price": 180.25,
       "label_short": "Rising",
       "zone": "greed"
@@ -644,7 +628,7 @@
     {
       "date": "2026-03-16",
       "score": 59,
-      "score_raw": 58.83,
+      "score_raw": 58.79,
       "price": 183.22,
       "label_short": "Rising",
       "zone": "greed"
@@ -652,7 +636,7 @@
     {
       "date": "2026-03-17",
       "score": 56,
-      "score_raw": 56.18,
+      "score_raw": 56.13,
       "price": 181.93,
       "label_short": "Rising",
       "zone": "greed"
@@ -660,7 +644,7 @@
     {
       "date": "2026-03-18",
       "score": 54,
-      "score_raw": 53.76,
+      "score_raw": 53.71,
       "price": 180.4,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -668,7 +652,7 @@
     {
       "date": "2026-03-19",
       "score": 52,
-      "score_raw": 52.46,
+      "score_raw": 52.42,
       "price": 178.56,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -676,7 +660,7 @@
     {
       "date": "2026-03-20",
       "score": 46,
-      "score_raw": 46.33,
+      "score_raw": 46.29,
       "price": 172.7,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -684,7 +668,7 @@
     {
       "date": "2026-03-23",
       "score": 48,
-      "score_raw": 48.32,
+      "score_raw": 48.27,
       "price": 175.64,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -692,7 +676,7 @@
     {
       "date": "2026-03-24",
       "score": 48,
-      "score_raw": 48.18,
+      "score_raw": 48.13,
       "price": 175.2,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -700,7 +684,7 @@
     {
       "date": "2026-03-25",
       "score": 52,
-      "score_raw": 52.02,
+      "score_raw": 51.97,
       "price": 178.68,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -708,7 +692,7 @@
     {
       "date": "2026-03-26",
       "score": 47,
-      "score_raw": 47.22,
+      "score_raw": 47.18,
       "price": 171.24,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -716,7 +700,7 @@
     {
       "date": "2026-03-27",
       "score": 47,
-      "score_raw": 47.19,
+      "score_raw": 47.14,
       "price": 167.52,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -724,7 +708,7 @@
     {
       "date": "2026-03-30",
       "score": 44,
-      "score_raw": 44.41,
+      "score_raw": 44.37,
       "price": 165.17,
       "label_short": "Half-mast",
       "zone": "fear"
@@ -732,7 +716,7 @@
     {
       "date": "2026-03-31",
       "score": 52,
-      "score_raw": 52.08,
+      "score_raw": 52.04,
       "price": 174.4,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -740,7 +724,7 @@
     {
       "date": "2026-04-01",
       "score": 52,
-      "score_raw": 52.19,
+      "score_raw": 52.14,
       "price": 175.75,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -748,7 +732,7 @@
     {
       "date": "2026-04-02",
       "score": 56,
-      "score_raw": 56.5,
+      "score_raw": 56.45,
       "price": 177.39,
       "label_short": "Rising",
       "zone": "greed"
@@ -756,7 +740,7 @@
     {
       "date": "2026-04-06",
       "score": 60,
-      "score_raw": 59.61,
+      "score_raw": 59.57,
       "price": 177.64,
       "label_short": "Rising",
       "zone": "greed"
@@ -764,7 +748,7 @@
     {
       "date": "2026-04-07",
       "score": 60,
-      "score_raw": 60.1,
+      "score_raw": 60.05,
       "price": 178.1,
       "label_short": "Rising",
       "zone": "greed"
@@ -772,7 +756,7 @@
     {
       "date": "2026-04-08",
       "score": 61,
-      "score_raw": 61.15,
+      "score_raw": 61.1,
       "price": 182.08,
       "label_short": "Rising",
       "zone": "greed"
@@ -780,7 +764,7 @@
     {
       "date": "2026-04-09",
       "score": 62,
-      "score_raw": 62.14,
+      "score_raw": 62.09,
       "price": 183.91,
       "label_short": "Rising",
       "zone": "greed"
@@ -788,7 +772,7 @@
     {
       "date": "2026-04-10",
       "score": 67,
-      "score_raw": 66.85,
+      "score_raw": 66.79,
       "price": 188.63,
       "label_short": "Rising",
       "zone": "greed"
@@ -796,7 +780,7 @@
     {
       "date": "2026-04-13",
       "score": 66,
-      "score_raw": 65.72,
+      "score_raw": 65.66,
       "price": 189.31,
       "label_short": "Rising",
       "zone": "greed"
@@ -804,15 +788,15 @@
     {
       "date": "2026-04-14",
       "score": 70,
-      "score_raw": 69.94,
+      "score_raw": 69.89,
       "price": 196.51,
       "label_short": "Rising",
       "zone": "greed"
     },
     {
       "date": "2026-04-15",
-      "score": 72,
-      "score_raw": 71.53,
+      "score": 71,
+      "score_raw": 71.47,
       "price": 198.87,
       "label_short": "Rising",
       "zone": "greed"
@@ -820,7 +804,7 @@
     {
       "date": "2026-04-16",
       "score": 71,
-      "score_raw": 71.08,
+      "score_raw": 71.03,
       "price": 198.35,
       "label_short": "Rising",
       "zone": "greed"
@@ -828,7 +812,7 @@
     {
       "date": "2026-04-17",
       "score": 73,
-      "score_raw": 73.35,
+      "score_raw": 73.3,
       "price": 201.68,
       "label_short": "Rising",
       "zone": "greed"
@@ -836,7 +820,7 @@
     {
       "date": "2026-04-20",
       "score": 76,
-      "score_raw": 75.64,
+      "score_raw": 75.58,
       "price": 202.06,
       "label_short": "Rock Hard",
       "zone": "extreme_greed"
@@ -844,7 +828,7 @@
     {
       "date": "2026-04-21",
       "score": 71,
-      "score_raw": 70.7,
+      "score_raw": 70.65,
       "price": 199.88,
       "label_short": "Rising",
       "zone": "greed"
@@ -852,7 +836,7 @@
     {
       "date": "2026-04-22",
       "score": 72,
-      "score_raw": 72.28,
+      "score_raw": 72.22,
       "price": 202.5,
       "label_short": "Rising",
       "zone": "greed"
@@ -860,7 +844,7 @@
     {
       "date": "2026-04-23",
       "score": 68,
-      "score_raw": 68.26,
+      "score_raw": 68.2,
       "price": 199.64,
       "label_short": "Rising",
       "zone": "greed"
@@ -868,7 +852,7 @@
     {
       "date": "2026-04-24",
       "score": 77,
-      "score_raw": 77.49,
+      "score_raw": 77.42,
       "price": 208.27,
       "label_short": "Rock Hard",
       "zone": "extreme_greed"
@@ -876,7 +860,7 @@
     {
       "date": "2026-04-27",
       "score": 83,
-      "score_raw": 82.91,
+      "score_raw": 82.85,
       "price": 216.61,
       "label_short": "Rock Hard",
       "zone": "extreme_greed"
@@ -884,7 +868,7 @@
     {
       "date": "2026-04-28",
       "score": 80,
-      "score_raw": 80.23,
+      "score_raw": 80.17,
       "price": 213.17,
       "label_short": "Rock Hard",
       "zone": "extreme_greed"
@@ -892,7 +876,7 @@
     {
       "date": "2026-04-29",
       "score": 77,
-      "score_raw": 77.46,
+      "score_raw": 77.4,
       "price": 209.25,
       "label_short": "Rock Hard",
       "zone": "extreme_greed"
@@ -900,7 +884,7 @@
     {
       "date": "2026-04-30",
       "score": 65,
-      "score_raw": 64.7,
+      "score_raw": 64.64,
       "price": 199.57,
       "label_short": "Rising",
       "zone": "greed"
@@ -908,7 +892,7 @@
     {
       "date": "2026-05-01",
       "score": 61,
-      "score_raw": 60.71,
+      "score_raw": 60.65,
       "price": 198.45,
       "label_short": "Rising",
       "zone": "greed"
@@ -916,7 +900,7 @@
     {
       "date": "2026-05-04",
       "score": 59,
-      "score_raw": 59.38,
+      "score_raw": 59.32,
       "price": 198.48,
       "label_short": "Rising",
       "zone": "greed"
@@ -924,7 +908,7 @@
     {
       "date": "2026-05-05",
       "score": 58,
-      "score_raw": 57.61,
+      "score_raw": 57.55,
       "price": 196.5,
       "label_short": "Rising",
       "zone": "greed"
@@ -932,7 +916,7 @@
     {
       "date": "2026-05-06",
       "score": 66,
-      "score_raw": 65.7,
+      "score_raw": 65.64,
       "price": 207.83,
       "label_short": "Rising",
       "zone": "greed"
@@ -940,15 +924,15 @@
     {
       "date": "2026-05-07",
       "score": 71,
-      "score_raw": 71.18,
+      "score_raw": 71.11,
       "price": 211.5,
       "label_short": "Rising",
       "zone": "greed"
     },
     {
       "date": "2026-05-08",
-      "score": 74,
-      "score_raw": 73.55,
+      "score": 73,
+      "score_raw": 73.49,
       "price": 215.2,
       "label_short": "Rising",
       "zone": "greed"
@@ -956,7 +940,7 @@
     {
       "date": "2026-05-11",
       "score": 75,
-      "score_raw": 75.18,
+      "score_raw": 75.11,
       "price": 219.44,
       "label_short": "Rising",
       "zone": "greed"
@@ -964,7 +948,7 @@
     {
       "date": "2026-05-12",
       "score": 76,
-      "score_raw": 76.22,
+      "score_raw": 76.15,
       "price": 220.78,
       "label_short": "Rock Hard",
       "zone": "extreme_greed"
@@ -972,7 +956,7 @@
     {
       "date": "2026-05-13",
       "score": 77,
-      "score_raw": 76.61,
+      "score_raw": 76.54,
       "price": 225.83,
       "label_short": "Rock Hard",
       "zone": "extreme_greed"
@@ -980,7 +964,7 @@
     {
       "date": "2026-05-14",
       "score": 78,
-      "score_raw": 78.33,
+      "score_raw": 78.26,
       "price": 235.74,
       "label_short": "Rock Hard",
       "zone": "extreme_greed"
@@ -988,7 +972,7 @@
     {
       "date": "2026-05-15",
       "score": 68,
-      "score_raw": 68.13,
+      "score_raw": 68.07,
       "price": 225.32,
       "label_short": "Rising",
       "zone": "greed"
@@ -996,15 +980,15 @@
     {
       "date": "2026-05-18",
       "score": 64,
-      "score_raw": 64.2,
+      "score_raw": 64.13,
       "price": 222.32,
       "label_short": "Rising",
       "zone": "greed"
     },
     {
       "date": "2026-05-19",
-      "score": 63,
-      "score_raw": 62.55,
+      "score": 62,
+      "score_raw": 62.48,
       "price": 220.61,
       "label_short": "Rising",
       "zone": "greed"
@@ -1012,7 +996,7 @@
     {
       "date": "2026-05-20",
       "score": 63,
-      "score_raw": 63.19,
+      "score_raw": 63.12,
       "price": 223.47,
       "label_short": "Rising",
       "zone": "greed"
@@ -1020,7 +1004,7 @@
     {
       "date": "2026-05-21",
       "score": 58,
-      "score_raw": 58.06,
+      "score_raw": 57.99,
       "price": 219.51,
       "label_short": "Rising",
       "zone": "greed"
@@ -1028,7 +1012,7 @@
     {
       "date": "2026-05-22",
       "score": 56,
-      "score_raw": 55.67,
+      "score_raw": 55.61,
       "price": 215.33,
       "label_short": "Rising",
       "zone": "greed"
@@ -1036,7 +1020,7 @@
     {
       "date": "2026-05-26",
       "score": 56,
-      "score_raw": 55.8,
+      "score_raw": 55.74,
       "price": 214.86,
       "label_short": "Rising",
       "zone": "greed"
@@ -1044,7 +1028,7 @@
     {
       "date": "2026-05-27",
       "score": 54,
-      "score_raw": 54.48,
+      "score_raw": 54.42,
       "price": 212.6,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -1052,7 +1036,7 @@
     {
       "date": "2026-05-28",
       "score": 56,
-      "score_raw": 56.21,
+      "score_raw": 56.14,
       "price": 214.25,
       "label_short": "Rising",
       "zone": "greed"
@@ -1060,7 +1044,7 @@
     {
       "date": "2026-05-29",
       "score": 58,
-      "score_raw": 57.94,
+      "score_raw": 57.87,
       "price": 211.14,
       "label_short": "Rising",
       "zone": "greed"
@@ -1068,7 +1052,7 @@
     {
       "date": "2026-06-01",
       "score": 68,
-      "score_raw": 67.89,
+      "score_raw": 67.82,
       "price": 224.36,
       "label_short": "Rising",
       "zone": "greed"
@@ -1076,7 +1060,7 @@
     {
       "date": "2026-06-02",
       "score": 66,
-      "score_raw": 66.35,
+      "score_raw": 66.28,
       "price": 222.82,
       "label_short": "Rising",
       "zone": "greed"
@@ -1084,15 +1068,15 @@
     {
       "date": "2026-06-03",
       "score": 59,
-      "score_raw": 58.59,
+      "score_raw": 58.52,
       "price": 214.75,
       "label_short": "Rising",
       "zone": "greed"
     },
     {
       "date": "2026-06-04",
-      "score": 63,
-      "score_raw": 62.55,
+      "score": 62,
+      "score_raw": 62.48,
       "price": 218.66,
       "label_short": "Rising",
       "zone": "greed"
@@ -1100,7 +1084,7 @@
     {
       "date": "2026-06-05",
       "score": 47,
-      "score_raw": 46.79,
+      "score_raw": 46.72,
       "price": 205.1,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -1108,7 +1092,7 @@
     {
       "date": "2026-06-08",
       "score": 47,
-      "score_raw": 46.87,
+      "score_raw": 46.8,
       "price": 208.64,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -1116,7 +1100,7 @@
     {
       "date": "2026-06-09",
       "score": 46,
-      "score_raw": 46.35,
+      "score_raw": 46.28,
       "price": 208.19,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -1124,7 +1108,7 @@
     {
       "date": "2026-06-10",
       "score": 40,
-      "score_raw": 40.14,
+      "score_raw": 40.07,
       "price": 200.42,
       "label_short": "Half-mast",
       "zone": "fear"
@@ -1132,7 +1116,7 @@
     {
       "date": "2026-06-11",
       "score": 43,
-      "score_raw": 43.0,
+      "score_raw": 42.93,
       "price": 204.87,
       "label_short": "Half-mast",
       "zone": "fear"
@@ -1140,7 +1124,7 @@
     {
       "date": "2026-06-12",
       "score": 47,
-      "score_raw": 47.33,
+      "score_raw": 47.27,
       "price": 205.19,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -1148,7 +1132,7 @@
     {
       "date": "2026-06-15",
       "score": 54,
-      "score_raw": 54.43,
+      "score_raw": 54.36,
       "price": 212.45,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -1156,7 +1140,7 @@
     {
       "date": "2026-06-16",
       "score": 49,
-      "score_raw": 49.49,
+      "score_raw": 49.42,
       "price": 207.41,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -1164,7 +1148,7 @@
     {
       "date": "2026-06-17",
       "score": 49,
-      "score_raw": 49.11,
+      "score_raw": 49.05,
       "price": 204.65,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -1172,7 +1156,7 @@
     {
       "date": "2026-06-18",
       "score": 53,
-      "score_raw": 53.01,
+      "score_raw": 52.93,
       "price": 210.69,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -1180,7 +1164,7 @@
     {
       "date": "2026-06-22",
       "score": 51,
-      "score_raw": 51.43,
+      "score_raw": 51.36,
       "price": 208.65,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -1188,7 +1172,7 @@
     {
       "date": "2026-06-23",
       "score": 41,
-      "score_raw": 40.83,
+      "score_raw": 40.76,
       "price": 200.04,
       "label_short": "Half-mast",
       "zone": "fear"
@@ -1196,7 +1180,7 @@
     {
       "date": "2026-06-24",
       "score": 41,
-      "score_raw": 40.58,
+      "score_raw": 40.51,
       "price": 199.0,
       "label_short": "Half-mast",
       "zone": "fear"
@@ -1204,7 +1188,7 @@
     {
       "date": "2026-06-25",
       "score": 38,
-      "score_raw": 37.81,
+      "score_raw": 37.74,
       "price": 195.74,
       "label_short": "Half-mast",
       "zone": "fear"
@@ -1212,7 +1196,7 @@
     {
       "date": "2026-06-26",
       "score": 33,
-      "score_raw": 33.43,
+      "score_raw": 33.36,
       "price": 192.53,
       "label_short": "Half-mast",
       "zone": "fear"
@@ -1220,7 +1204,7 @@
     {
       "date": "2026-06-29",
       "score": 36,
-      "score_raw": 36.23,
+      "score_raw": 36.16,
       "price": 194.97,
       "label_short": "Half-mast",
       "zone": "fear"
@@ -1228,7 +1212,7 @@
     {
       "date": "2026-06-30",
       "score": 45,
-      "score_raw": 45.05,
+      "score_raw": 44.98,
       "price": 200.09,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -1236,7 +1220,7 @@
     {
       "date": "2026-07-01",
       "score": 43,
-      "score_raw": 42.82,
+      "score_raw": 42.75,
       "price": 197.58,
       "label_short": "Half-mast",
       "zone": "fear"
@@ -1244,7 +1228,7 @@
     {
       "date": "2026-07-02",
       "score": 42,
-      "score_raw": 42.26,
+      "score_raw": 42.18,
       "price": 194.83,
       "label_short": "Half-mast",
       "zone": "fear"
@@ -1252,7 +1236,7 @@
     {
       "date": "2026-07-06",
       "score": 44,
-      "score_raw": 43.64,
+      "score_raw": 43.56,
       "price": 195.55,
       "label_short": "Half-mast",
       "zone": "fear"
@@ -1260,7 +1244,7 @@
     {
       "date": "2026-07-07",
       "score": 50,
-      "score_raw": 50.1,
+      "score_raw": 50.02,
       "price": 196.93,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -1268,7 +1252,7 @@
     {
       "date": "2026-07-08",
       "score": 55,
-      "score_raw": 54.94,
+      "score_raw": 54.85,
       "price": 204.12,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -1276,7 +1260,7 @@
     {
       "date": "2026-07-09",
       "score": 54,
-      "score_raw": 53.83,
+      "score_raw": 53.74,
       "price": 202.78,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -1284,7 +1268,7 @@
     {
       "date": "2026-07-10",
       "score": 64,
-      "score_raw": 64.1,
+      "score_raw": 64.01,
       "price": 210.96,
       "label_short": "Rising",
       "zone": "greed"
@@ -1292,7 +1276,7 @@
     {
       "date": "2026-07-13",
       "score": 54,
-      "score_raw": 54.47,
+      "score_raw": 54.39,
       "price": 203.53,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -1300,7 +1284,7 @@
     {
       "date": "2026-07-14",
       "score": 61,
-      "score_raw": 60.84,
+      "score_raw": 60.75,
       "price": 211.8,
       "label_short": "Rising",
       "zone": "greed"
@@ -1308,7 +1292,7 @@
     {
       "date": "2026-07-15",
       "score": 60,
-      "score_raw": 59.97,
+      "score_raw": 59.87,
       "price": 212.5,
       "label_short": "Rising",
       "zone": "greed"
@@ -1316,7 +1300,7 @@
     {
       "date": "2026-07-16",
       "score": 55,
-      "score_raw": 55.32,
+      "score_raw": 55.23,
       "price": 207.4,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -1324,15 +1308,15 @@
     {
       "date": "2026-07-17",
       "score": 48,
-      "score_raw": 47.9,
+      "score_raw": 47.81,
       "price": 202.81,
       "label_short": "Neutral",
       "zone": "neutral"
     },
     {
       "date": "2026-07-20",
-      "score": 51,
-      "score_raw": 50.57,
+      "score": 50,
+      "score_raw": 50.48,
       "price": 203.28,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -1340,7 +1324,7 @@
     {
       "date": "2026-07-21",
       "score": 53,
-      "score_raw": 52.64,
+      "score_raw": 52.55,
       "price": 207.29,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -1348,7 +1332,7 @@
     {
       "date": "2026-07-22",
       "score": 61,
-      "score_raw": 60.78,
+      "score_raw": 60.69,
       "price": 212.06,
       "label_short": "Rising",
       "zone": "greed"
@@ -1356,7 +1340,7 @@
     {
       "date": "2026-07-23",
       "score": 58,
-      "score_raw": 58.26,
+      "score_raw": 58.17,
       "price": 208.76,
       "label_short": "Rising",
       "zone": "greed"
@@ -1364,7 +1348,7 @@
     {
       "date": "2026-07-24",
       "score": 58,
-      "score_raw": 58.15,
+      "score_raw": 58.06,
       "price": 206.84,
       "label_short": "Rising",
       "zone": "greed"
@@ -1372,7 +1356,7 @@
     {
       "date": "2026-07-27",
       "score": 44,
-      "score_raw": 44.11,
+      "score_raw": 44.02,
       "price": 196.51,
       "label_short": "Half-mast",
       "zone": "fear"
@@ -1380,7 +1364,7 @@
     {
       "date": "2026-07-28",
       "score": 43,
-      "score_raw": 43.48,
+      "score_raw": 43.39,
       "price": 197.01,
       "label_short": "Half-mast",
       "zone": "fear"
@@ -1388,7 +1372,7 @@
     {
       "date": "2026-07-29",
       "score": 35,
-      "score_raw": 34.85,
+      "score_raw": 34.77,
       "price": 190.01,
       "label_short": "Half-mast",
       "zone": "fear"
@@ -1396,15 +1380,15 @@
     {
       "date": "2026-07-30",
       "score": 40,
-      "score_raw": 40.04,
+      "score_raw": 39.95,
       "price": 195.04,
       "label_short": "Half-mast",
       "zone": "fear"
     },
     {
       "date": "2026-07-31",
-      "score": 47,
-      "score_raw": 46.58,
+      "score": 46,
+      "score_raw": 46.49,
       "price": 200.75,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -1412,7 +1396,7 @@
     {
       "date": "2026-08-03",
       "score": 55,
-      "score_raw": 55.4,
+      "score_raw": 55.31,
       "price": 206.64,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -1420,7 +1404,7 @@
     {
       "date": "2026-08-04",
       "score": 60,
-      "score_raw": 59.79,
+      "score_raw": 59.69,
       "price": 211.94,
       "label_short": "Rising",
       "zone": "greed"
@@ -1428,7 +1412,7 @@
     {
       "date": "2026-08-05",
       "score": 65,
-      "score_raw": 65.29,
+      "score_raw": 65.2,
       "price": 219.22,
       "label_short": "Rising",
       "zone": "greed"
@@ -1436,7 +1420,7 @@
     {
       "date": "2026-08-06",
       "score": 65,
-      "score_raw": 65.04,
+      "score_raw": 64.95,
       "price": 218.99,
       "label_short": "Rising",
       "zone": "greed"
@@ -1444,7 +1428,7 @@
     {
       "date": "2026-08-07",
       "score": 68,
-      "score_raw": 68.21,
+      "score_raw": 68.11,
       "price": 223.96,
       "label_short": "Rising",
       "zone": "greed"
@@ -1452,7 +1436,7 @@
     {
       "date": "2026-08-10",
       "score": 63,
-      "score_raw": 63.07,
+      "score_raw": 62.98,
       "price": 217.55,
       "label_short": "Rising",
       "zone": "greed"
@@ -1460,7 +1444,7 @@
     {
       "date": "2026-08-11",
       "score": 62,
-      "score_raw": 61.91,
+      "score_raw": 61.82,
       "price": 217.5,
       "label_short": "Rising",
       "zone": "greed"
@@ -1468,7 +1452,7 @@
     {
       "date": "2026-08-12",
       "score": 66,
-      "score_raw": 65.67,
+      "score_raw": 65.57,
       "price": 224.09,
       "label_short": "Rising",
       "zone": "greed"
@@ -1476,7 +1460,7 @@
     {
       "date": "2026-08-13",
       "score": 68,
-      "score_raw": 68.35,
+      "score_raw": 68.25,
       "price": 225.3,
       "label_short": "Rising",
       "zone": "greed"
@@ -1484,15 +1468,15 @@
     {
       "date": "2026-08-14",
       "score": 68,
-      "score_raw": 68.12,
+      "score_raw": 68.02,
       "price": 225.16,
       "label_short": "Rising",
       "zone": "greed"
     },
     {
       "date": "2026-08-17",
-      "score": 70,
-      "score_raw": 69.54,
+      "score": 69,
+      "score_raw": 69.44,
       "price": 225.01,
       "label_short": "Rising",
       "zone": "greed"
@@ -1500,7 +1484,7 @@
     {
       "date": "2026-08-18",
       "score": 63,
-      "score_raw": 62.71,
+      "score_raw": 62.61,
       "price": 219.74,
       "label_short": "Rising",
       "zone": "greed"
@@ -1508,7 +1492,7 @@
     {
       "date": "2026-08-19",
       "score": 58,
-      "score_raw": 58.01,
+      "score_raw": 57.91,
       "price": 217.56,
       "label_short": "Rising",
       "zone": "greed"
@@ -1516,23 +1500,23 @@
     {
       "date": "2026-08-20",
       "score": 58,
-      "score_raw": 57.62,
+      "score_raw": 57.52,
       "price": 216.85,
       "label_short": "Rising",
       "zone": "greed"
     },
     {
       "date": "2026-08-21",
-      "score": 56,
-      "score_raw": 55.59,
+      "score": 55,
+      "score_raw": 55.49,
       "price": 214.72,
-      "label_short": "Rising",
-      "zone": "greed"
+      "label_short": "Neutral",
+      "zone": "neutral"
     },
     {
       "date": "2026-08-24",
       "score": 53,
-      "score_raw": 52.97,
+      "score_raw": 52.88,
       "price": 208.48,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -1540,7 +1524,7 @@
     {
       "date": "2026-08-25",
       "score": 58,
-      "score_raw": 58.23,
+      "score_raw": 58.14,
       "price": 213.05,
       "label_short": "Rising",
       "zone": "greed"
@@ -1548,7 +1532,7 @@
     {
       "date": "2026-08-26",
       "score": 57,
-      "score_raw": 57.46,
+      "score_raw": 57.37,
       "price": 209.66,
       "label_short": "Rising",
       "zone": "greed"
@@ -1556,7 +1540,7 @@
     {
       "date": "2026-08-27",
       "score": 69,
-      "score_raw": 69.2,
+      "score_raw": 69.1,
       "price": 227.98,
       "label_short": "Rising",
       "zone": "greed"
@@ -1564,7 +1548,7 @@
     {
       "date": "2026-08-28",
       "score": 57,
-      "score_raw": 57.39,
+      "score_raw": 57.3,
       "price": 217.55,
       "label_short": "Rising",
       "zone": "greed"
@@ -1572,7 +1556,7 @@
     {
       "date": "2026-08-31",
       "score": 62,
-      "score_raw": 61.64,
+      "score_raw": 61.54,
       "price": 220.78,
       "label_short": "Rising",
       "zone": "greed"
@@ -1580,7 +1564,7 @@
     {
       "date": "2026-09-01",
       "score": 56,
-      "score_raw": 56.34,
+      "score_raw": 56.24,
       "price": 217.44,
       "label_short": "Rising",
       "zone": "greed"
@@ -1588,7 +1572,7 @@
     {
       "date": "2026-09-02",
       "score": 63,
-      "score_raw": 62.92,
+      "score_raw": 62.82,
       "price": 224.41,
       "label_short": "Rising",
       "zone": "greed"
@@ -1596,7 +1580,7 @@
     {
       "date": "2026-09-03",
       "score": 62,
-      "score_raw": 62.25,
+      "score_raw": 62.15,
       "price": 228.45,
       "label_short": "Rising",
       "zone": "greed"
@@ -1604,7 +1588,7 @@
     {
       "date": "2026-09-04",
       "score": 66,
-      "score_raw": 66.11,
+      "score_raw": 66.0,
       "price": 230.36,
       "label_short": "Rising",
       "zone": "greed"
@@ -1612,15 +1596,15 @@
     {
       "date": "2026-09-08",
       "score": 62,
-      "score_raw": 61.94,
+      "score_raw": 61.84,
       "price": 225.73,
       "label_short": "Rising",
       "zone": "greed"
     },
     {
       "date": "2026-09-09",
-      "score": 61,
-      "score_raw": 60.5,
+      "score": 60,
+      "score_raw": 60.41,
       "price": 223.67,
       "label_short": "Rising",
       "zone": "greed"
@@ -1628,7 +1612,7 @@
     {
       "date": "2026-09-10",
       "score": 52,
-      "score_raw": 52.42,
+      "score_raw": 52.33,
       "price": 218.36,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -1636,7 +1620,7 @@
     {
       "date": "2026-09-11",
       "score": 51,
-      "score_raw": 51.13,
+      "score_raw": 51.03,
       "price": 218.29,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -1644,7 +1628,7 @@
     {
       "date": "2026-09-14",
       "score": 43,
-      "score_raw": 43.1,
+      "score_raw": 43.0,
       "price": 210.96,
       "label_short": "Half-mast",
       "zone": "fear"
@@ -1652,7 +1636,7 @@
     {
       "date": "2026-09-15",
       "score": 45,
-      "score_raw": 44.76,
+      "score_raw": 44.67,
       "price": 212.17,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -1660,7 +1644,7 @@
     {
       "date": "2026-09-16",
       "score": 48,
-      "score_raw": 47.86,
+      "score_raw": 47.76,
       "price": 213.9,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -1668,7 +1652,7 @@
     {
       "date": "2026-09-17",
       "score": 55,
-      "score_raw": 54.99,
+      "score_raw": 54.89,
       "price": 219.34,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -1676,7 +1660,7 @@
     {
       "date": "2026-09-18",
       "score": 58,
-      "score_raw": 58.08,
+      "score_raw": 57.98,
       "price": 222.27,
       "label_short": "Rising",
       "zone": "greed"
@@ -1684,7 +1668,7 @@
     {
       "date": "2026-09-21",
       "score": 65,
-      "score_raw": 64.66,
+      "score_raw": 64.56,
       "price": 227.38,
       "label_short": "Rising",
       "zone": "greed"
@@ -1692,7 +1676,7 @@
     {
       "date": "2026-09-22",
       "score": 67,
-      "score_raw": 67.34,
+      "score_raw": 67.23,
       "price": 228.87,
       "label_short": "Rising",
       "zone": "greed"
@@ -1700,7 +1684,7 @@
     {
       "date": "2026-09-23",
       "score": 63,
-      "score_raw": 62.98,
+      "score_raw": 62.88,
       "price": 225.51,
       "label_short": "Rising",
       "zone": "greed"
@@ -1708,7 +1692,7 @@
     {
       "date": "2026-09-24",
       "score": 61,
-      "score_raw": 61.27,
+      "score_raw": 61.17,
       "price": 224.58,
       "label_short": "Rising",
       "zone": "greed"
@@ -1716,7 +1700,7 @@
     {
       "date": "2026-09-25",
       "score": 66,
-      "score_raw": 65.94,
+      "score_raw": 65.84,
       "price": 225.07,
       "label_short": "Rising",
       "zone": "greed"
@@ -1724,7 +1708,7 @@
     {
       "date": "2026-09-28",
       "score": 72,
-      "score_raw": 72.13,
+      "score_raw": 72.03,
       "price": 228.86,
       "label_short": "Rising",
       "zone": "greed"
@@ -1732,7 +1716,7 @@
     {
       "date": "2026-09-29",
       "score": 69,
-      "score_raw": 69.36,
+      "score_raw": 69.26,
       "price": 227.21,
       "label_short": "Rising",
       "zone": "greed"
@@ -1740,7 +1724,7 @@
     {
       "date": "2026-09-30",
       "score": 72,
-      "score_raw": 72.21,
+      "score_raw": 72.11,
       "price": 228.38,
       "label_short": "Rising",
       "zone": "greed"
@@ -1748,7 +1732,7 @@
     {
       "date": "2026-10-01",
       "score": 75,
-      "score_raw": 74.71,
+      "score_raw": 74.61,
       "price": 230.86,
       "label_short": "Rising",
       "zone": "greed"
@@ -1756,7 +1740,7 @@
     {
       "date": "2026-10-02",
       "score": 77,
-      "score_raw": 76.82,
+      "score_raw": 76.71,
       "price": 233.95,
       "label_short": "Rock Hard",
       "zone": "extreme_greed"
@@ -1764,7 +1748,7 @@
     {
       "date": "2026-10-05",
       "score": 79,
-      "score_raw": 79.46,
+      "score_raw": 79.36,
       "price": 238.9,
       "label_short": "Rock Hard",
       "zone": "extreme_greed"
@@ -1772,7 +1756,7 @@
     {
       "date": "2026-10-06",
       "score": 80,
-      "score_raw": 80.27,
+      "score_raw": 80.17,
       "price": 239.24,
       "label_short": "Rock Hard",
       "zone": "extreme_greed"
@@ -1780,7 +1764,7 @@
     {
       "date": "2026-10-07",
       "score": 78,
-      "score_raw": 78.37,
+      "score_raw": 78.27,
       "price": 237.47,
       "label_short": "Rock Hard",
       "zone": "extreme_greed"
@@ -1788,7 +1772,7 @@
     {
       "date": "2026-10-08",
       "score": 70,
-      "score_raw": 70.35,
+      "score_raw": 70.26,
       "price": 230.48,
       "label_short": "Rising",
       "zone": "greed"
@@ -1796,7 +1780,7 @@
     {
       "date": "2026-10-09",
       "score": 68,
-      "score_raw": 68.1,
+      "score_raw": 68.01,
       "price": 229.28,
       "label_short": "Rising",
       "zone": "greed"
@@ -1804,7 +1788,7 @@
     {
       "date": "2026-10-12",
       "score": 66,
-      "score_raw": 65.8,
+      "score_raw": 65.71,
       "price": 226.32,
       "label_short": "Rising",
       "zone": "greed"
@@ -1812,15 +1796,15 @@
     {
       "date": "2026-10-13",
       "score": 68,
-      "score_raw": 67.68,
+      "score_raw": 67.58,
       "price": 228.52,
       "label_short": "Rising",
       "zone": "greed"
     },
     {
       "date": "2026-10-14",
-      "score": 60,
-      "score_raw": 59.52,
+      "score": 59,
+      "score_raw": 59.44,
       "price": 221.3,
       "label_short": "Rising",
       "zone": "greed"
@@ -1828,7 +1812,7 @@
     {
       "date": "2026-10-15",
       "score": 56,
-      "score_raw": 55.87,
+      "score_raw": 55.78,
       "price": 217.23,
       "label_short": "Rising",
       "zone": "greed"
@@ -1836,7 +1820,7 @@
     {
       "date": "2026-10-16",
       "score": 53,
-      "score_raw": 52.66,
+      "score_raw": 52.57,
       "price": 214.13,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -1844,7 +1828,7 @@
     {
       "date": "2026-10-19",
       "score": 56,
-      "score_raw": 55.95,
+      "score_raw": 55.86,
       "price": 217.09,
       "label_short": "Rising",
       "zone": "greed"
@@ -1852,7 +1836,7 @@
     {
       "date": "2026-10-20",
       "score": 55,
-      "score_raw": 54.76,
+      "score_raw": 54.68,
       "price": 216.47,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -1860,7 +1844,7 @@
     {
       "date": "2026-10-21",
       "score": 63,
-      "score_raw": 62.6,
+      "score_raw": 62.51,
       "price": 221.97,
       "label_short": "Rising",
       "zone": "greed"
@@ -1868,7 +1852,7 @@
     {
       "date": "2026-10-22",
       "score": 52,
-      "score_raw": 51.6,
+      "score_raw": 51.51,
       "price": 212.21,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -1876,7 +1860,7 @@
     {
       "date": "2026-10-23",
       "score": 51,
-      "score_raw": 51.1,
+      "score_raw": 51.01,
       "price": 210.96,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -1884,7 +1868,7 @@
     {
       "date": "2026-10-26",
       "score": 55,
-      "score_raw": 55.21,
+      "score_raw": 55.12,
       "price": 216.0,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -1892,7 +1876,7 @@
     {
       "date": "2026-10-27",
       "score": 58,
-      "score_raw": 57.63,
+      "score_raw": 57.55,
       "price": 217.94,
       "label_short": "Rising",
       "zone": "greed"
@@ -1900,7 +1884,7 @@
     {
       "date": "2026-10-28",
       "score": 53,
-      "score_raw": 53.13,
+      "score_raw": 53.04,
       "price": 215.38,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -1908,7 +1892,7 @@
     {
       "date": "2026-10-29",
       "score": 54,
-      "score_raw": 53.72,
+      "score_raw": 53.64,
       "price": 213.66,
       "label_short": "Neutral",
       "zone": "neutral"
@@ -1916,7 +1900,7 @@
     {
       "date": "2026-10-30",
       "score": 43,
-      "score_raw": 43.48,
+      "score_raw": 43.39,
       "price": 204.64,
       "label_short": "Half-mast",
       "zone": "fear"
@@ -1924,7 +1908,7 @@
     {
       "date": "2026-11-02",
       "score": 41,
-      "score_raw": 40.78,
+      "score_raw": 40.7,
       "price": 202.06,
       "label_short": "Half-mast",
       "zone": "fear"
@@ -1932,7 +1916,7 @@
     {
       "date": "2026-11-03",
       "score": 44,
-      "score_raw": 43.97,
+      "score_raw": 43.88,
       "price": 206.69,
       "label_short": "Half-mast",
       "zone": "fear"
@@ -1940,7 +1924,7 @@
     {
       "date": "2026-11-04",
       "score": 38,
-      "score_raw": 38.33,
+      "score_raw": 38.25,
       "price": 200.13,
       "label_short": "Half-mast",
       "zone": "fear"
@@ -1948,7 +1932,7 @@
     {
       "date": "2026-11-05",
       "score": 21,
-      "score_raw": 20.63,
+      "score_raw": 20.56,
       "price": 181.6,
       "label_short": "Limp",
       "zone": "limp"
@@ -1956,7 +1940,7 @@
     {
       "date": "2026-11-06",
       "score": 24,
-      "score_raw": 23.63,
+      "score_raw": 23.56,
       "price": 186.64,
       "label_short": "Limp",
       "zone": "limp"
@@ -1964,7 +1948,7 @@
     {
       "date": "2026-11-09",
       "score": 18,
-      "score_raw": 18.49,
+      "score_raw": 18.42,
       "price": 178.67,
       "label_short": "Limp",
       "zone": "limp"
@@ -1972,7 +1956,7 @@
     {
       "date": "2026-11-10",
       "score": 13,
-      "score_raw": 13.07,
+      "score_raw": 13.0,
       "price": 168.89,
       "label_short": "Limp",
       "zone": "limp"
@@ -1980,7 +1964,7 @@
     {
       "date": "2026-11-11",
       "score": 15,
-      "score_raw": 15.36,
+      "score_raw": 15.29,
       "price": 173.73,
       "label_short": "Limp",
       "zone": "limp"
@@ -1988,7 +1972,7 @@
     {
       "date": "2026-11-12",
       "score": 16,
-      "score_raw": 15.62,
+      "score_raw": 15.56,
       "price": 166.19,
       "label_short": "Limp",
       "zone": "limp"
@@ -1996,7 +1980,7 @@
     {
       "date": "2026-11-13",
       "score": 14,
-      "score_raw": 13.75,
+      "score_raw": 13.69,
       "price": 162.85,
       "label_short": "Limp",
       "zone": "limp"
@@ -2004,7 +1988,7 @@
     {
       "date": "2026-11-16",
       "score": 11,
-      "score_raw": 11.38,
+      "score_raw": 11.33,
       "price": 156.14,
       "label_short": "Limp",
       "zone": "limp"
@@ -2012,7 +1996,7 @@
     {
       "date": "2026-11-17",
       "score": 12,
-      "score_raw": 11.97,
+      "score_raw": 11.91,
       "price": 155.46,
       "label_short": "Limp",
       "zone": "limp"
@@ -2020,7 +2004,7 @@
     {
       "date": "2026-11-18",
       "score": 10,
-      "score_raw": 10.43,
+      "score_raw": 10.38,
       "price": 150.96,
       "label_short": "Limp",
       "zone": "limp"
@@ -2028,7 +2012,7 @@
     {
       "date": "2026-11-19",
       "score": 10,
-      "score_raw": 9.9,
+      "score_raw": 9.85,
       "price": 145.98,
       "label_short": "Limp",
       "zone": "limp"
@@ -2036,7 +2020,7 @@
     {
       "date": "2026-11-20",
       "score": 5,
-      "score_raw": 4.77,
+      "score_raw": 4.74,
       "price": 125.53,
       "label_short": "Limp",
       "zone": "limp"
@@ -2044,7 +2028,7 @@
     {
       "date": "2026-11-23",
       "score": 26,
-      "score_raw": 26.08,
+      "score_raw": 26.04,
       "price": 165.05,
       "label_short": "Half-mast",
       "zone": "fear"
@@ -2052,7 +2036,7 @@
     {
       "date": "2026-11-24",
       "score": 20,
-      "score_raw": 19.74,
+      "score_raw": 19.7,
       "price": 155.38,
       "label_short": "Limp",
       "zone": "limp"
@@ -2060,7 +2044,7 @@
     {
       "date": "2026-11-25",
       "score": 17,
-      "score_raw": 17.28,
+      "score_raw": 17.24,
       "price": 149.3,
       "label_short": "Limp",
       "zone": "limp"
@@ -2068,7 +2052,7 @@
     {
       "date": "2026-11-27",
       "score": 20,
-      "score_raw": 20.25,
+      "score_raw": 20.21,
       "price": 150.49,
       "label_short": "Limp",
       "zone": "limp"
@@ -2076,7 +2060,7 @@
     {
       "date": "2026-11-30",
       "score": 24,
-      "score_raw": 24.23,
+      "score_raw": 24.19,
       "price": 152.55,
       "label_short": "Limp",
       "zone": "limp"
@@ -2084,7 +2068,7 @@
     {
       "date": "2026-12-01",
       "score": 18,
-      "score_raw": 18.11,
+      "score_raw": 18.06,
       "price": 156.67,
       "label_short": "Limp",
       "zone": "limp"
@@ -2092,8 +2076,16 @@
     {
       "date": "2026-12-02",
       "score": 18,
-      "score_raw": 17.6,
-      "price": 151.525,
+      "score_raw": 17.86,
+      "price": 151.72,
+      "label_short": "Limp",
+      "zone": "limp"
+    },
+    {
+      "date": "2026-12-03",
+      "score": 20,
+      "score_raw": 19.56,
+      "price": 150.57,
       "label_short": "Limp",
       "zone": "limp"
     }
