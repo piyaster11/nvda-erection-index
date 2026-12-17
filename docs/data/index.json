@@ -3,16 +3,16 @@
   "name": "NVIDIA Erection Index",
   "source": "Yahoo Finance",
   "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?range=2y&interval=1d&events=history",
-  "as_of": "2026-12-14",
-  "as_of_label": "December 14, 2026",
+  "as_of": "2026-12-15",
+  "as_of_label": "December 15, 2026",
   "timezone": "America/New_York",
-  "generated_at": "2026-12-16T09:38:51Z",
-  "price": 123.62,
-  "prev_close_price": 127.53,
-  "change": -3.91,
-  "change_pct": -3.07,
-  "score": 9,
-  "score_raw": 9.07,
+  "generated_at": "2026-12-17T01:57:00Z",
+  "price": 119.22,
+  "prev_close_price": 123.62,
+  "change": -4.4,
+  "change_pct": -3.56,
+  "score": 8,
+  "score_raw": 7.83,
   "label": "Limp / Extreme Fear",
   "label_short": "Limp",
   "zone": "limp",
@@ -21,18 +21,18 @@
       "id": "momentum",
       "name": "Price vs 125-day MA",
       "description": "How far the adjusted close sits above or below its 125-session moving average.",
-      "value_label": "-38.4% vs 125-day MA",
-      "score": 2.1,
-      "ma125": 200.5776,
-      "pct_vs_ma": -38.37
+      "value_label": "-40.4% vs 125-day MA",
+      "score": 1.7,
+      "ma125": 199.8986,
+      "pct_vs_ma": -40.36
     },
     {
       "id": "rsi",
       "name": "14-day RSI",
       "description": "Wilder relative strength index. High RSI leans greedy; low RSI leans fearful.",
-      "value_label": "31.1",
-      "score": 31.1,
-      "rsi": 31.12
+      "value_label": "29.5",
+      "score": 29.5,
+      "rsi": 29.46
     },
     {
       "id": "range",
@@ -41,70 +41,62 @@
       "value_label": "0.1% of 52-week range",
       "score": 0.1,
       "high52": 243.37,
-      "low52": 123.54,
-      "range_pct": 0.07
+      "low52": 119.11,
+      "range_pct": 0.09
     },
     {
       "id": "volatility",
       "name": "20-day vs 1-year volatility",
       "description": "Inverse reading: short-term volatility above its 1-year average scores lower (fear); calmer tape scores higher.",
-      "value_label": "2.50\u00d7 the 1-year average",
+      "value_label": "2.49\u00d7 the 1-year average",
       "score": 0.1,
-      "ratio": 2.499,
-      "vol20": 8.403,
-      "vol1y": 3.363
+      "ratio": 2.495,
+      "vol20": 8.393,
+      "vol1y": 3.364
     },
     {
       "id": "returns",
       "name": "5 / 20-day return",
       "description": "Average of short-term (5-session) and medium-term (20-session) price returns.",
-      "value_label": "-5.5% (5d) \u00b7 -24.0% (20d)",
-      "score": 12.0,
-      "ret5_pct": -5.54,
-      "ret20_pct": -23.97
+      "value_label": "-8.2% (5d) \u00b7 -23.5% (20d)",
+      "score": 7.8,
+      "ret5_pct": -8.19,
+      "ret20_pct": -23.52
     }
   ],
   "history": {
     "previous_close": {
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "score": 9,
-      "score_raw": 9.25,
+      "score_raw": 9.07,
       "label": "Limp / Extreme Fear",
       "label_short": "Limp",
       "zone": "limp",
-      "price": 127.53,
-      "close": 127.53
+      "price": 123.62,
+      "close": 123.62
     },
     "week_ago": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "score": 8,
-      "score_raw": 8.47,
+      "score_raw": 8.14,
       "label": "Limp / Extreme Fear",
       "label_short": "Limp",
       "zone": "limp",
-      "price": 130.87,
-      "close": 130.87
+      "price": 129.86,
+      "close": 129.86
     },
     "month_ago": {
-      "date": "2026-11-12",
-      "score": 16,
-      "score_raw": 15.56,
+      "date": "2026-11-13",
+      "score": 14,
+      "score_raw": 13.69,
       "label": "Limp / Extreme Fear",
       "label_short": "Limp",
       "zone": "limp",
-      "price": 165.9248,
-      "close": 166.19
+      "price": 162.5901,
+      "close": 162.85
     }
   },
   "series": [
-    {
-      "date": "2025-12-18",
-      "score": 54,
-      "score_raw": 54.2,
-      "price": 174.14,
-      "label_short": "Neutral",
-      "zone": "neutral"
-    },
     {
       "date": "2025-12-19",
       "score": 65,
@@ -2078,6 +2070,14 @@
       "score": 9,
       "score_raw": 9.07,
       "price": 123.62,
+      "label_short": "Limp",
+      "zone": "limp"
+    },
+    {
+      "date": "2026-12-15",
+      "score": 8,
+      "score_raw": 7.83,
+      "price": 119.22,
       "label_short": "Limp",
       "zone": "limp"
     }
